@@ -17,8 +17,7 @@ Here are some ideas to get you started:
 Avi Escobedo
 
 Education
-Colchester High School
-High School Diploma
-
 Northeastern University
-Bachelor's of Science in Computer Science and Media Arts (ongoing)
+Bachelor's of Science in Computer Science and Media Arts
+Boston, MA 
+September 2025 - May 2029
