@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: he/they
 - ⚡ Fun fact: ...
 -->
+Avi Escobedo
+
+Education
+Colchester High School
+High School Diploma
+
+Northeastern University
+Bachelor's of Science in Computer Science and Media Arts (ongoing)
