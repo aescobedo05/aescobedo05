@@ -33,11 +33,16 @@
 ---
 ### 📊 Stats
 
-  <a href="#"><img width=860 src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&theme=react&name=aescobedo05"/></a>
-  <br/>
-![Commits per day](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aescobedo05&theme=react&timeZone=America/New_York)
-[![GitHub Streak](https://streak-stats.demolab.com?user=aescobedo05&theme=react&hide_border=true&mode=weekly&card_width=515&card_height=200)](https://git.io/streak-stats)
+<a><img width=100% src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&amp;theme=react&amp;animation=load&amp;name=aescobedo05&amp;title_color=1f65c1&amp;text_color=ffffff&amp;bg_color=0d0d10&amp;border_color=0d0d10&amp;icon_color=1f65c1&amp;chart_color=1f65c1" alt=""></a>
+<br/>
 
+
+  <div class="image-row">
+    <a><img width=39.9% src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aescobedo05&amp;theme=react&amp;animation=load&amp;timeZone=America%2FNew_York&amp;title_color=1f65c1&amp;text_color=ffffff&amp;bg_color=0d0d10&amp;border_color=0d0d10&amp;icon_color=1f65c1&amp;chart_color=1f65c1" alt=""></a>
+    <a href="https://git.io/streak-stats"><img width=59.5% src="https://streak-stats.demolab.com?user=aescobedo05&theme=nord&hide_border=true&background=0D0D10&ring=1F65C1&fire=1F65C1&dates=FFFFFF&stroke=1F65C1&border=1F65C1&currStreakNum=1F65C1&sideNums=1F65C1&currStreakLabel=1F65C1&sideLabels=1F65C1&excludeDaysLabel=1F65C1" alt="GitHub Streak" /></a>
+
+  </div>
+  
 ---
 
 <img src="https://raw.githubusercontent.com/aescobedo05/aescobedo05/main/footer.svg" width="100%" alt="Sleek Wave">
