@@ -32,8 +32,7 @@
 ---
 ### 📊 Stats
 
-![Avi's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&theme=react&name=aescobedo05)
-
-
+  <a href="#"><img width=840 src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&theme=react"/></a>
+  <br/>
 ![Commits per day](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aescobedo05&theme=react&timeZone=America/New_York)
 ![GitHub Streak](https://streak-stats.demolab.com?user=aescobedo05&theme=react&hide_border=true&mode=weekly&card_height=200)
