@@ -1,10 +1,11 @@
-![Avi Escobedo](https://shieldcn.dev/header/surface.svg?title=Avi+Escobedo&subtitle=Data+Engineer+and+UI%2FUX+Designer&size=wide&mode=dark&theme=rose&align=left&image=https%3A%2F%2Fi.pinimg.com%2F1200x%2F4c%2Fe0%2F33%2F4ce03353332b150ffabbd2355fcd99be.jpg&overlay=.8)
+<img src="https://raw.githubusercontent.com/aescobedo05/aescobedo05/main/header.svg" width="100%" alt="Sleek Hero">
+
 
 ![](https://komarev.com/ghpvc/?username=aescobedo05&color=blue&style=for-the-badge&abbreviated=true)
 [![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:escobedo.av@northeastern.edu)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/avi-escobedo)
 
-## Hi! I'm Avi&nbsp; │📍Boston, MA
+---
 
 ### ⭐ About Me
 
@@ -32,7 +33,11 @@
 ---
 ### 📊 Stats
 
-  <a href="#"><img width=860 src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&theme=react"/></a>
+  <a href="#"><img width=860 src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aescobedo05&theme=react&name=aescobedo05"/></a>
   <br/>
 ![Commits per day](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aescobedo05&theme=react&timeZone=America/New_York)
-![GitHub Streak](https://streak-stats.demolab.com?user=aescobedo05&theme=react&hide_border=true&mode=weekly&card_height=200)
+[![GitHub Streak](https://streak-stats.demolab.com?user=aescobedo05&theme=react&hide_border=true&mode=weekly&card_width=515&card_height=200)](https://git.io/streak-stats)
+
+---
+
+<img src="https://raw.githubusercontent.com/aescobedo05/aescobedo05/main/footer.svg" width="100%" alt="Sleek Wave">
