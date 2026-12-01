@@ -1,23 +1,30 @@
-## Hi there 👋
+![Avi Escobedo](https://shieldcn.dev/header/surface.svg?title=Avi+Escobedo&subtitle=Data+Engineer+and+UI%2FUX+Designer&size=wide&mode=dark&theme=rose&align=left&image=https%3A%2F%2Fi.pinimg.com%2F1200x%2F4c%2Fe0%2F33%2F4ce03353332b150ffabbd2355fcd99be.jpg&overlay=.8)
 
-<!--
-**aescobedo05/aescobedo05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![](https://komarev.com/ghpvc/?username=aescobedo05&color=blue&style=for-the-badge&abbreviated=true)
+[![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:escobedo.av@northeastern.edu)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/avi-escobedo)
 
-Here are some ideas to get you started:
+## Hi! I'm Avi&nbsp; │📍Boston, MA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: he/they
-- ⚡ Fun fact: ...
--->
-Avi Escobedo
+### ⭐ About Me
 
-Education
-Northeastern University
-Bachelor's of Science in Computer Science and Media Arts
-Boston, MA 
-September 2025 - May 2029
+&nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Computer Science and Media Arts @ Northeastern University
+
+&nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Product Designer @ [Code4Community](https://www.c4cneu.com/)
+
+&nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Hobbies: Making Short Films, Photography, Crocheting, Video Games, Learning New Skills
+
+---
+
+### 🛠️ Tech Stack
+#### Languages:
+![Skill Icons](https://skills.syvixor.com/api/icons?i=python,sql,java,html,css3&perline=12&radius=45)
+
+#### Frameworks:
+![Skill Icons](https://skills.syvixor.com/api/icons?i=pandas,numpy,matplotlib,fastapi,uvicorn,junit5&perline=12&radius=45)
+
+#### Databases:
+![Skill Icons](https://skills.syvixor.com/api/icons?i=mysql,sqlite&perline=12&radius=45)
+
+#### Technologies:
+![Skill Icons](https://skills.syvixor.com/api/icons?i=github,visualstudiocode,figma,adobeaftereffects,adobeaudition,adobeillustrator,adobephotoshop,adobepremierepro,adobelightroom&perline=12&radius=45)
