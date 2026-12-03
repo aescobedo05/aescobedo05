@@ -39,7 +39,7 @@
 
   <div class="image-row">
     <a><img width=39.9% src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aescobedo05&amp;theme=react&amp;animation=load&amp;timeZone=America%2FNew_York&amp;title_color=1f65c1&amp;text_color=ffffff&amp;bg_color=0d0d10&amp;border_color=0d0d10&amp;icon_color=1f65c1&amp;chart_color=1f65c1" alt=""></a>
-    <a href="https://git.io/streak-stats"><img width=59.5% src="https://streak-stats.demolab.com?user=aescobedo05&theme=nord&hide_border=true&background=0D0D10&ring=1F65C1&fire=1F65C1&dates=FFFFFF&stroke=1F65C1&border=1F65C1&currStreakNum=1F65C1&sideNums=1F65C1&currStreakLabel=1F65C1&sideLabels=1F65C1&excludeDaysLabel=1F65C1" alt="GitHub Streak" /></a>
+    <a href="https://git.io/streak-stats"><img width=59.5% src="https://streak-stats.demolab.com?user=aescobedo05&theme=nord&hide_border=true&background=0D0D10&ring=1F65C1&fire=1F65C1&dates=FFFFFF&stroke=1F65C1&border=1F65C1&currStreakNum=1F65C1&sideNums=1F65C1&currStreakLabel=1F65C1&sideLabels=1F65C1&excludeDaysLabel=1F65C1&mode=weekly" alt="GitHub Streak" /></a>
 
   </div>
   
