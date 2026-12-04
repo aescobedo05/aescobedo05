@@ -13,6 +13,8 @@
 
 &nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Product Designer @ [Code4Community](https://www.c4cneu.com/)
 
+&nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Currently Leanring: AWS Cloud Fundamentals
+
 &nbsp;&nbsp;–&nbsp;&nbsp;&nbsp;Hobbies: Making Short Films, Photography, Crocheting, Video Games, Learning New Skills
 
 ---
